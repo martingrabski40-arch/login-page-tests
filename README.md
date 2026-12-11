@@ -1,5 +1,7 @@
 # Login Page Tests
 
+![Tests](https://github.com/martingrabski40-arch/login-page-tests/actions/workflows/tests.yml/badge.svg)
+
 Automated UI tests for a login page, written in Python with **pytest** and **Playwright**.
 
 The tests run against [the-internet.herokuapp.com/login](https://the-internet.herokuapp.com/login), a public practice site built for test automation.
